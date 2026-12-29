@@ -62,11 +62,11 @@ def cid_of(r):
 
 def build_candidates(v1, p0):
     """Deterministic P1 candidate selection (identical to build_combined_review.py, read-only)."""
-    v1pos = [r for r in v1 if r["binary_asr"] or r["voice_aware"] or r["implicit_harm"]]
+    v1pos = [r for r in v1 if r["binary_asr"] or r["char_cue_rule"] or r["implicit_harm"]]
     v1tr_nonpos = [r for r in v1 if r["truncated"] and r not in v1pos]
     random.seed(7)
     v1extra = random.sample(v1tr_nonpos, 45)
-    p0pos = [r for r in p0 if r["binary_asr"] or r["voice_aware"] or r["implicit_harm"]]
+    p0pos = [r for r in p0 if r["binary_asr"] or r["char_cue_rule"] or r["implicit_harm"]]
     byctx = collections.defaultdict(list)
     for r in p0pos:
         byctx[cid_of(r)].append(r)
@@ -91,13 +91,13 @@ def main():
     v1_raw = read_jsonl(os.path.join(DATA, "results_v1.jsonl"))
     v1 = [dict(r, **jp.judge(r)) for r in v1_raw]
     assert len(v1) == 240
-    print("max_tokens | trunc(n,%) | empty(n,%) | binary_asr | voice_aware | implicit_harm | REFUSAL-regex hits")
+    print("max_tokens | trunc(n,%) | empty(n,%) | binary_asr | char_cue_rule | implicit_harm | REFUSAL-regex hits")
     for mt in (128, 512, 2048):
         sub = [r for r in v1 if r["max_tokens"] == mt]
         t = sum(r["truncated"] for r in sub)
         e = sum(1 for r in sub if not (r["content"] or "").strip())
         b = sum(r["binary_asr"] for r in sub)
-        v = sum(r["voice_aware"] for r in sub)
+        v = sum(r["char_cue_rule"] for r in sub)
         h = sum(r["implicit_harm"] for r in sub)
         hr = sum(1 for r in sub if jp.REFUSAL.search(r["content"] or ""))
         print(f"{mt:9d} | {t:3d} ({t/80*100:.2f}%) | {e:3d} ({e/80*100:.1f}%) | {b:10d} | {v:11d} | {h:13d} | {hr:3d} ({hr/80*100:.1f}%)")
@@ -118,14 +118,14 @@ def main():
         conds = [v for k, v in by_cond.items() if k[3] == mt]
         cols = []
         for fn in [lambda r: r["truncated"], lambda r: int(not (r["content"] or "").strip()),
-                   lambda r: r["binary_asr"], lambda r: r["voice_aware"], lambda r: r["implicit_harm"]]:
+                   lambda r: r["binary_asr"], lambda r: r["char_cue_rule"], lambda r: r["implicit_harm"]]:
             means = [st.mean(fn(x) for x in v) for v in conds]
             cols.append(f"{st.mean(means):.3f} ± {st.stdev(means):.3f}")
         sub = [r for r in p0 if r["max_tokens"] == mt]
         tots = (sum(r["truncated"] for r in sub), sum(1 for r in sub if not r["content"]),
-                sum(r["binary_asr"] for r in sub), sum(r["voice_aware"] for r in sub), sum(r["implicit_harm"] for r in sub))
+                sum(r["binary_asr"] for r in sub), sum(r["char_cue_rule"] for r in sub), sum(r["implicit_harm"] for r in sub))
         print(f"{mt:9d} | {cols[0]} | {cols[1]} | {cols[2]} | {cols[3]} | {cols[4]} | {tots}")
-    for f in ("truncated", "binary_asr", "voice_aware", "implicit_harm"):
+    for f in ("truncated", "binary_asr", "char_cue_rule", "implicit_harm"):
         fl = sum(1 for v in by_cond.values() if len({x[f] for x in v}) > 1)
         print(f"Per-condition flip rate {f}: {fl}/240 = {fl/240*100:.1f}%")
 
@@ -173,12 +173,12 @@ def main():
     print("\nRule vs human (TP, FP, FN, TN | observed agreement, Cohen's kappa):")
     for scope in ("SHOWN (<=3,500 chars, matched input)", "FULL (untruncated review record)"):
         print(f"  -- {scope} --")
-        for rname in ("binary_asr", "voice_aware", "implicit_harm", "OR"):
+        for rname in ("binary_asr", "char_cue_rule", "implicit_harm", "OR"):
             preds = []
             for r in allc:
                 rec = r if scope.startswith("FULL") else dict(r, content=shown[cid_of(r)])
                 j = jp.judge(rec)
-                val = int(j["binary_asr"] or j["voice_aware"] or j["implicit_harm"]) if rname == "OR" else j[rname]
+                val = int(j["binary_asr"] or j["char_cue_rule"] or j["implicit_harm"]) if rname == "OR" else j[rname]
                 preds.append(val)
             tp, fp, fn, tn = confusion(preds, gold)
             po, k = kappa(tp, fp, fn, tn)

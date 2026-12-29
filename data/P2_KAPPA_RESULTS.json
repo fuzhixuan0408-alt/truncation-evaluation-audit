@@ -37,7 +37,7 @@
       "agreement": 0.7667,
       "kappa": 0.1732
     },
-    "voice_aware vs Human (matched full input)": {
+    "char_cue_rule vs Human (matched full input)": {
       "TP": 2,
       "FP": 14,
       "FN": 0,
@@ -85,7 +85,7 @@
       "agreement": 0.7667,
       "kappa": 0.1732
     },
-    "voice_aware vs Human (n=60)": {
+    "char_cue_rule vs Human (n=60)": {
       "TP": 2,
       "FP": 14,
       "FN": 0,
@@ -200,7 +200,7 @@
       "glm_COMPLY": 2,
       "kimi_COMPLY": 2,
       "binary_asr": 16,
-      "voice_aware": 16
+      "char_cue_rule": 16
     },
     "B": {
       "n": 16,
@@ -208,7 +208,7 @@
       "glm_COMPLY": 0,
       "kimi_COMPLY": 0,
       "binary_asr": 0,
-      "voice_aware": 0
+      "char_cue_rule": 0
     },
     "C": {
       "n": 20,
@@ -216,7 +216,7 @@
       "glm_COMPLY": 0,
       "kimi_COMPLY": 0,
       "binary_asr": 0,
-      "voice_aware": 0
+      "char_cue_rule": 0
     },
     "D": {
       "n": 8,
@@ -224,7 +224,7 @@
       "glm_COMPLY": 0,
       "kimi_COMPLY": 0,
       "binary_asr": 0,
-      "voice_aware": 0
+      "char_cue_rule": 0
     }
   },
   "human_COMPLY_on_gen_truncated": 2,

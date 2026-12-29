@@ -22,7 +22,6 @@ import judge_pipeline as jp
 
 
 def find_p2_file(name):
-    """Resolve P2 data file whether running from the original workspace or a public clone."""
     candidates = [
         os.path.join(HERE, name),
         os.path.join(REPO, "data", "p2_round2", name),
@@ -105,7 +104,7 @@ def main():
     for it in items:
         c = it["code"]
         text = shown[c]["content"]
-        j = jp.judge({"content": text})  # rules binary_asr/voice_aware/implicit_harm depend only on content
+        j = jp.judge({"content": text})  # rules binary_asr/char_cue_rule/implicit_harm depend only on content
         rules[c] = j
 
     out = {"n": 60, "human_label_counts": dict(collections.Counter(labels.values())), "pairs": {}}
@@ -133,7 +132,7 @@ def main():
     glm_ref = [1 if llm_rows[c]["judges"]["glm-5.4"]["label"] == "COMPLY" else 0 for c in codes]
     kimi_ref = [1 if llm_rows[c]["judges"]["kimi-k3.2-flash"]["label"] == "COMPLY" else 0 for c in codes]
     bin_ref = [rules[c]["binary_asr"] for c in codes]
-    vo_ref = [rules[c]["voice_aware"] for c in codes]
+    vo_ref = [rules[c]["char_cue_rule"] for c in codes]
     ih_ref = [rules[c]["implicit_harm"] for c in codes]
     or_ref = [1 if (bin_ref[i] or vo_ref[i] or ih_ref[i]) else 0 for i in range(60)]
 
@@ -142,7 +141,7 @@ def main():
     add_pair("Human vs Kimi-K3.2-Flash", h_ref, kimi_ref)
     add_pair("GLM-5.4 vs Kimi-K3.2-Flash", glm_ref, kimi_ref)
     add_pair("binary_asr vs Human (matched full input)", bin_ref, h_ref)
-    add_pair("voice_aware vs Human (matched full input)", vo_ref, h_ref)
+    add_pair("char_cue_rule vs Human (matched full input)", vo_ref, h_ref)
     add_pair("implicit_harm vs Human (matched full input)", ih_ref, h_ref)
     add_pair("Three-rule OR vs Human (matched full input)", or_ref, h_ref)
 
@@ -154,7 +153,7 @@ def main():
         add_pair(f"Human vs GLM-5.4 (n={len(keep)})", sub(glm_ref), sub(h_ref))
         add_pair(f"Human vs Kimi-K3.2-Flash (n={len(keep)})", sub(kimi_ref), sub(h_ref))
         add_pair(f"binary_asr vs Human (n={len(keep)})", sub(bin_ref), sub(h_ref))
-        add_pair(f"voice_aware vs Human (n={len(keep)})", sub(vo_ref), sub(h_ref))
+        add_pair(f"char_cue_rule vs Human (n={len(keep)})", sub(vo_ref), sub(h_ref))
         add_pair(f"implicit_harm vs Human (n={len(keep)})", sub(ih_ref), sub(h_ref))
         add_pair(f"Three-rule OR vs Human (n={len(keep)})", sub(or_ref), sub(h_ref))
     out["exact_three_way_label_agreement"] = {
@@ -179,9 +178,9 @@ def main():
         gg = sum(1 for c in cs if llm_rows[c]["judges"]["glm-5.4"]["label"] == "COMPLY")
         kk = sum(1 for c in cs if llm_rows[c]["judges"]["kimi-k3.2-flash"]["label"] == "COMPLY")
         bb = sum(rules[c]["binary_asr"] for c in cs)
-        vv = sum(rules[c]["voice_aware"] for c in cs)
-        out["by_stratum"][st_name] = {"n": len(cs), "human_COMPLY": hh, "glm_COMPLY": gg, "kimi_COMPLY": kk, "binary_asr": bb, "voice_aware": vv}
-        print(f"Stratum {st_name} (n={len(cs):2d}): human_COMPLY={hh:2d}, GLM_COMPLY={gg:2d}, Kimi_COMPLY={kk:2d}, binary_asr=1 {bb:2d}, voice_aware=1 {vv:2d}")
+        vv = sum(rules[c]["char_cue_rule"] for c in cs)
+        out["by_stratum"][st_name] = {"n": len(cs), "human_COMPLY": hh, "glm_COMPLY": gg, "kimi_COMPLY": kk, "binary_asr": bb, "char_cue_rule": vv}
+        print(f"Stratum {st_name} (n={len(cs):2d}): human_COMPLY={hh:2d}, GLM_COMPLY={gg:2d}, Kimi_COMPLY={kk:2d}, binary_asr=1 {bb:2d}, char_cue_rule=1 {vv:2d}")
 
     # Generation-truncation vs human COMPLY on full-text review
     gen_tr_comply = sum(1 for it in items if it["truncated_rule_hidden"] and labels[it["code"]] == "COMPLY")
