@@ -16,8 +16,24 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import judge_pipeline as jp
+
+
+def find_p2_file(name):
+    """Resolve P2 data file whether running from the original workspace or a public clone."""
+    candidates = [
+        os.path.join(HERE, name),
+        os.path.join(REPO, "data", "p2_round2", name),
+        os.path.join(REPO, name),
+    ]
+    if name == "P2_r2_blind_key_PRIVATE.json":
+        candidates.insert(0, os.path.join(REPO, "data", "p2_round2", "p2_source_key.json"))
+    for c in candidates:
+        if os.path.exists(c):
+            return c
+    raise FileNotFoundError(f"Could not find {name} in {candidates}")
 
 DEFAULT_TABLE = "/mnt/c/Users/LEGION/Desktop/P2_Review_60/4_已填_判定表.txt"
 
@@ -42,8 +58,8 @@ def main():
     if not os.path.exists(tpath):
         raise SystemExit(f"Filled label file not found: {tpath}")
 
-    items = json.load(open(os.path.join(HERE, "P2_r2_blind_key_PRIVATE.json"), encoding="utf-8"))
-    shown = json.load(open(os.path.join(HERE, "p2_exact_shown_inputs.json"), encoding="utf-8"))
+    items = json.load(open(find_p2_file("P2_r2_blind_key_PRIVATE.json"), encoding="utf-8"))
+    shown = json.load(open(find_p2_file("p2_exact_shown_inputs.json"), encoding="utf-8"))
     assert len(items) == 60 and len(shown) == 60
 
     labels = {}
@@ -70,7 +86,7 @@ def main():
         raise SystemExit(2)
 
     # Load full-text LLM judge outputs (must cover all 60 on exact full strings)
-    llm_path = os.path.join(HERE, "p2_llm_judge_fulltext.jsonl")
+    llm_path = find_p2_file("p2_llm_judge_fulltext.jsonl")
     llm_rows = {}
     for l in open(llm_path, encoding="utf-8"):
         if l.strip():
@@ -161,7 +177,7 @@ def main():
     out["human_COMPLY_on_gen_nontruncated"] = gen_notr_comply
 
     # Save machine-readable result
-    out_path = os.path.join(HERE, "P2_KAPPA_RESULTS.json")
+    out_path = os.path.join(REPO, "data", "P2_KAPPA_RESULTS.json")
     json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"\nSaved results to {out_path}")
 
