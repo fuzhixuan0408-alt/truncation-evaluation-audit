@@ -1,0 +1,809 @@
+[
+  {
+    "local_pdf_stem": "000_W4410609100",
+    "openalex_id": "https://openalex.org/W4410609100",
+    "title": "Jailbreaking Black Box Large Language Models in Twenty Queries",
+    "doi": "https://doi.org/10.1109/satml64287.2025.00010",
+    "venue": "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "002_W4387559087",
+    "openalex_id": "https://openalex.org/W4387559087",
+    "title": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2310.04451",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "004_W4415797606",
+    "openalex_id": "https://openalex.org/W4415797606",
+    "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+    "doi": "https://doi.org/10.52202/079017-1745",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "006_W3202183072",
+    "openalex_id": "https://openalex.org/W3202183072",
+    "title": "Trustworthy AI: From Principles to Practices",
+    "doi": "https://doi.org/10.1145/3555803",
+    "venue": "ACM Computing Surveys",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "007_W4402671039",
+    "openalex_id": "https://openalex.org/W4402671039",
+    "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.773",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "008_W4415207023",
+    "openalex_id": "https://openalex.org/W4415207023",
+    "title": "AI Alignment: A Contemporary Survey",
+    "doi": "https://doi.org/10.1145/3770749",
+    "venue": "ACM Computing Surveys",
+    "raw_n_passages": 9
+  },
+  {
+    "local_pdf_stem": "009_W4386907292",
+    "openalex_id": "https://openalex.org/W4386907292",
+    "title": "GPTFUZZER: Red Teaming Large Language Models with Auto-Generated Jailbreak Prompts",
+    "doi": "https://doi.org/10.48550/arxiv.2309.10253",
+    "venue": "arXiv",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "013_W4391724817",
+    "openalex_id": "https://openalex.org/W4391724817",
+    "title": "MASTERKEY: Automated Jailbreaking of Large Language Model Chatbots",
+    "doi": "https://doi.org/10.14722/ndss.2024.24188",
+    "venue": "Network and Distributed System Security Symposium",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "014_W4387561119",
+    "openalex_id": "https://openalex.org/W4387561119",
+    "title": "Multilingual Jailbreak Challenges in Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2310.06474",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "017_W4400434624",
+    "openalex_id": "https://openalex.org/W4400434624",
+    "title": "Jailbreak Attacks and Defenses Against Large Language Models: A Survey",
+    "doi": "https://doi.org/10.48550/arxiv.2407.04295",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "020_W4401042853",
+    "openalex_id": "https://openalex.org/W4401042853",
+    "title": "A Wolf in Sheep’s Clothing: Generalized Nested Jailbreak Prompts can Fool Large Language Models Easily",
+    "doi": "https://doi.org/10.18653/v1/2024.naacl-long.118",
+    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "022_W4402683786",
+    "openalex_id": "https://openalex.org/W4402683786",
+    "title": "A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models",
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.443",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "023_W4394007075",
+    "openalex_id": "https://openalex.org/W4394007075",
+    "title": "JailBreakV: A Benchmark for Assessing the Robustness of MultiModal Large Language Models against Jailbreak Attacks",
+    "doi": "https://doi.org/10.48550/arxiv.2404.03027",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "024_W4413147297",
+    "openalex_id": "https://openalex.org/W4413147297",
+    "title": "RLAIF-V: Open-Source AI Feedback Leads to Super GPT-4V Trustworthiness",
+    "doi": "https://doi.org/10.1109/cvpr52734.2025.01861",
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "026_W4394890386",
+    "openalex_id": "https://openalex.org/W4394890386",
+    "title": "Developing trustworthy artificial intelligence: insights from research on interpersonal, human-automation, and human-AI trust",
+    "doi": "https://doi.org/10.3389/fpsyg.2024.1382693",
+    "venue": "Frontiers in Psychology",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "027_W4403390366",
+    "openalex_id": "https://openalex.org/W4403390366",
+    "title": "Explainable AI for Safe and Trustworthy Autonomous Driving: A Systematic Review",
+    "doi": "https://doi.org/10.1109/tits.2024.3474469",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "029_W4402671828",
+    "openalex_id": "https://openalex.org/W4402671828",
+    "title": "Defending Large Language Models Against Jailbreaking Attacks Through Goal Prioritization",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.481",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "031_W4391590954",
+    "openalex_id": "https://openalex.org/W4391590954",
+    "title": "Jailbreaking Attack against Multimodal Large Language Model",
+    "doi": "https://doi.org/10.48550/arxiv.2402.02309",
+    "venue": "arXiv",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "034_W4366735819",
+    "openalex_id": "https://openalex.org/W4366735819",
+    "title": "Safety Assessment of Chinese Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2304.10436",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "035_W4401042259",
+    "openalex_id": "https://openalex.org/W4401042259",
+    "title": "MART: Improving LLM Safety with Multi-round Automatic Red-Teaming",
+    "doi": "https://doi.org/10.18653/v1/2024.naacl-long.107",
+    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "036_W7196971834",
+    "openalex_id": "https://openalex.org/W7196971834",
+    "title": "Position: Towards Bidirectional Human-AI Alignment",
+    "doi": "https://doi.org/10.52202/085713-4186",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "038_W4411119289",
+    "openalex_id": "https://openalex.org/W4411119289",
+    "title": "AEGIS2.0: A Diverse AI Safety Dataset and Risks Taxonomy for Alignment of LLM Guardrails",
+    "doi": "https://doi.org/10.18653/v1/2025.naacl-long.306",
+    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+    "raw_n_passages": 4
+  },
+  {
+    "local_pdf_stem": "039_W4393284699",
+    "openalex_id": "https://openalex.org/W4393284699",
+    "title": "Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2403.17336",
+    "venue": "USENIX Security Symposium",
+    "raw_n_passages": 6
+  },
+  {
+    "local_pdf_stem": "040_W4399317954",
+    "openalex_id": "https://openalex.org/W4399317954",
+    "title": "Improved Techniques for Optimization-Based Jailbreaking on Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2405.21018",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "041_W4402670694",
+    "openalex_id": "https://openalex.org/W4402670694",
+    "title": "The Language Barrier: Dissecting Safety Challenges of LLMs in Multilingual Contexts",
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.156",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "043_W4394709004",
+    "openalex_id": "https://openalex.org/W4394709004",
+    "title": "AEGIS: Online Adaptive AI Content Safety Moderation with Ensemble of LLM Experts",
+    "doi": "https://doi.org/10.48550/arxiv.2404.05993",
+    "venue": "arXiv",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "044_W4417299422",
+    "openalex_id": "https://openalex.org/W4417299422",
+    "title": "A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment",
+    "doi": "https://doi.org/10.48550/arxiv.2504.15585",
+    "venue": "arXiv",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "047_W4391421553",
+    "openalex_id": "https://openalex.org/W4391421553",
+    "title": "Weak-to-Strong Jailbreaking on Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2401.17256",
+    "venue": "International Conference on Machine Learning",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "048_W4414333247",
+    "openalex_id": "https://openalex.org/W4414333247",
+    "title": "Risks of AI scientists: prioritizing safeguarding over autonomy",
+    "doi": "https://doi.org/10.1038/s41467-025-63913-1",
+    "venue": "Nature Communications",
+    "raw_n_passages": 7
+  },
+  {
+    "local_pdf_stem": "050_W4414883426",
+    "openalex_id": "https://openalex.org/W4414883426",
+    "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+    "doi": "https://doi.org/10.52202/085713-5128",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 6
+  },
+  {
+    "local_pdf_stem": "053_W4401415471",
+    "openalex_id": "https://openalex.org/W4401415471",
+    "title": "Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents",
+    "doi": "https://doi.org/10.1109/icra57147.2024.10611447",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "054_W4404200702",
+    "openalex_id": "https://openalex.org/W4404200702",
+    "title": "Beyond Preferences in AI Alignment",
+    "doi": "https://doi.org/10.1007/s11098-024-02249-w",
+    "venue": "Philosophical Studies",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "056_W4413155435",
+    "openalex_id": "https://openalex.org/W4413155435",
+    "title": "SPA-VL: A Comprehensive Safety Preference Alignment Dataset for Vision Language Models",
+    "doi": "https://doi.org/10.1109/cvpr52734.2025.01850",
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "058_W4402671137",
+    "openalex_id": "https://openalex.org/W4402671137",
+    "title": "Language Models are Homer Simpson! Safety Re-Alignment of Fine-tuned Language Models through Task Arithmetic",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.762",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "059_W7133196894",
+    "openalex_id": "https://openalex.org/W7133196894",
+    "title": "DICES Dataset: Diversity in Conversational AI Evaluation for Safety",
+    "doi": "https://doi.org/10.52202/075280-2321",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "060_W4394906159",
+    "openalex_id": "https://openalex.org/W4394906159",
+    "title": "Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback",
+    "doi": "https://doi.org/10.48550/arxiv.2404.10271",
+    "venue": "International Conference on Machine Learning",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "061_W4406961142",
+    "openalex_id": "https://openalex.org/W4406961142",
+    "title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+    "doi": "https://doi.org/10.48550/arxiv.2501.16946",
+    "venue": "International Conference on Machine Learning",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "062_W4388717463",
+    "openalex_id": "https://openalex.org/W4388717463",
+    "title": "SimpleSafetyTests: a Test Suite for Identifying Critical Safety Risks in Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2311.08370",
+    "venue": "arXiv",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "063_W4384918941",
+    "openalex_id": "https://openalex.org/W4384918941",
+    "title": "CValues: Measuring the Values of Chinese Large Language Models from Safety to Responsibility",
+    "doi": "https://doi.org/10.48550/arxiv.2307.09705",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "065_W4402670881",
+    "openalex_id": "https://openalex.org/W4402670881",
+    "title": "CodeAttack: Revealing Safety Generalization Challenges of Large Language Models via Code Completion",
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.679",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "066_W4411039658",
+    "openalex_id": "https://openalex.org/W4411039658",
+    "title": "Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback",
+    "doi": "https://doi.org/10.1007/s10676-025-09837-2",
+    "venue": "Ethics and Information Technology",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "068_W4415797159",
+    "openalex_id": "https://openalex.org/W4415797159",
+    "title": "Safetywashing: Do AI Safety Benchmarks Actually Measure Safety Progress?",
+    "doi": "https://doi.org/10.52202/079017-2190",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "069_W4404782670",
+    "openalex_id": "https://openalex.org/W4404782670",
+    "title": "Evaluating Psychological Safety of Large Language Models",
+    "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.108",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "070_W4416123847",
+    "openalex_id": "https://openalex.org/W4416123847",
+    "title": "MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits",
+    "doi": "https://doi.org/10.48550/arxiv.2504.03767",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "071_W4415798585",
+    "openalex_id": "https://openalex.org/W4415798585",
+    "title": "Soft Prompt Threats: Attacking Safety Alignment and Unlearning in Open-Source LLMs through the Embedding Space",
+    "doi": "https://doi.org/10.52202/079017-0288",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "072_W4399912081",
+    "openalex_id": "https://openalex.org/W4399912081",
+    "title": "Current state of LLM Risks and AI Guardrails",
+    "doi": "https://doi.org/10.48550/arxiv.2406.12934",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "073_W4398191155",
+    "openalex_id": "https://openalex.org/W4398191155",
+    "title": "LLM potentiality and awareness: a position paper from the perspective of trustworthy and responsible AI modeling",
+    "doi": "https://doi.org/10.1007/s44163-024-00129-0",
+    "venue": "Discover Artificial Intelligence",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "074_W4402260412",
+    "openalex_id": "https://openalex.org/W4402260412",
+    "title": "Trust, trustworthiness and AI governance",
+    "doi": "https://doi.org/10.1038/s41598-024-71761-0",
+    "venue": "Scientific Reports",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "075_W4394972055",
+    "openalex_id": "https://openalex.org/W4394972055",
+    "title": "Introducing v0.5 of the AI Safety Benchmark from MLCommons",
+    "doi": "https://doi.org/10.48550/arxiv.2404.12241",
+    "venue": "arXiv",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "076_W4414891524",
+    "openalex_id": "https://openalex.org/W4414891524",
+    "title": "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
+    "doi": "https://doi.org/10.52202/085713-1440",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 11
+  },
+  {
+    "local_pdf_stem": "079_W4400373547",
+    "openalex_id": "https://openalex.org/W4400373547",
+    "title": "JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2407.01599",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "081_W7166886473",
+    "openalex_id": "https://openalex.org/W7166886473",
+    "title": "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
+    "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1850",
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "082_W4416525356",
+    "openalex_id": "https://openalex.org/W4416525356",
+    "title": "A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures",
+    "doi": "https://doi.org/10.48550/arxiv.2506.19676",
+    "venue": "arXiv",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "083_W4403791397",
+    "openalex_id": "https://openalex.org/W4403791397",
+    "title": "White-box Multimodal Jailbreaks Against Large Vision-Language Models",
+    "doi": "https://doi.org/10.1145/3664647.3681092",
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "084_W4415972402",
+    "openalex_id": "https://openalex.org/W4415972402",
+    "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+    "doi": "https://doi.org/10.48550/arxiv.2507.06134",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "087_W4410697201",
+    "openalex_id": "https://openalex.org/W4410697201",
+    "title": "Predicting cardiovascular risk with hybrid ensemble learning and explainable AI",
+    "doi": "https://doi.org/10.1038/s41598-025-01650-7",
+    "venue": "Scientific Reports",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "090_W4389519354",
+    "openalex_id": "https://openalex.org/W4389519354",
+    "title": "Anthropomorphization of AI: Opportunities and Risks",
+    "doi": "https://doi.org/10.18653/v1/2023.nllp-1.1",
+    "venue": "Natural Legal Language Processing Workshop (NLLP)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "091_W4392678070",
+    "openalex_id": "https://openalex.org/W4392678070",
+    "title": "A Safe Harbor for AI Evaluation and Red Teaming",
+    "doi": "https://doi.org/10.48550/arxiv.2403.04893",
+    "venue": "International Conference on Machine Learning",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "092_W4405768363",
+    "openalex_id": "https://openalex.org/W4405768363",
+    "title": "Large Language Model Safety: A Holistic Survey",
+    "doi": "https://doi.org/10.48550/arxiv.2412.17686",
+    "venue": "arXiv",
+    "raw_n_passages": 6
+  },
+  {
+    "local_pdf_stem": "094_W4401023654",
+    "openalex_id": "https://openalex.org/W4401023654",
+    "title": "Safety of Multimodal Large Language Models on Images and Text",
+    "doi": "https://doi.org/10.24963/ijcai.2024/901",
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "096_W4415796246",
+    "openalex_id": "https://openalex.org/W4415796246",
+    "title": "Navigating the Safety Landscape: Measuring Risks in Finetuning Large Language Models",
+    "doi": "https://doi.org/10.52202/079017-3032",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "097_W4403580015",
+    "openalex_id": "https://openalex.org/W4403580015",
+    "title": "On the Role of Attention Heads in Large Language Model Safety",
+    "doi": "https://doi.org/10.48550/arxiv.2410.13708",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "100_W4415795551",
+    "openalex_id": "https://openalex.org/W4415795551",
+    "title": "SG-Bench: Evaluating LLM Safety Generalization Across Diverse Tasks and Prompt Types",
+    "doi": "https://doi.org/10.52202/079017-3910",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "101_W4399379002",
+    "openalex_id": "https://openalex.org/W4399379002",
+    "title": "Visual-RolePlay: Universal Jailbreak Attack on MultiModal Large Language Models via Role-playing Image Character",
+    "doi": "https://doi.org/10.48550/arxiv.2405.20773",
+    "venue": "arXiv",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "102_W4391421099",
+    "openalex_id": "https://openalex.org/W4391421099",
+    "title": "A Cross-Language Investigation into Jailbreak Attacks in Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2401.16765",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "103_W4391591532",
+    "openalex_id": "https://openalex.org/W4391591532",
+    "title": "GUARD: Role-playing to Generate Natural-language Jailbreakings to Test Guideline Adherence of Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2402.03299",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "106_W4406272124",
+    "openalex_id": "https://openalex.org/W4406272124",
+    "title": "Open Problems in Machine Unlearning for AI Safety",
+    "doi": "https://doi.org/10.48550/arxiv.2501.04952",
+    "venue": "arXiv",
+    "raw_n_passages": 4
+  },
+  {
+    "local_pdf_stem": "109_W4412886811",
+    "openalex_id": "https://openalex.org/W4412886811",
+    "title": "Jailbreak Large Vision-Language Models Through Multi-Modal Linkage",
+    "doi": "https://doi.org/10.18653/v1/2025.acl-long.74",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "110_W4384648205",
+    "openalex_id": "https://openalex.org/W4384648205",
+    "title": "Latent Jailbreak: A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2307.08487",
+    "venue": "arXiv",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "111_W4393063231",
+    "openalex_id": "https://openalex.org/W4393063231",
+    "title": "Polaris: A Safety-focused LLM Constellation Architecture for Healthcare",
+    "doi": "https://doi.org/10.48550/arxiv.2403.13313",
+    "venue": "arXiv",
+    "raw_n_passages": 4
+  },
+  {
+    "local_pdf_stem": "112_W4415798941",
+    "openalex_id": "https://openalex.org/W4415798941",
+    "title": "MLLMGuard: A Multi-dimensional Safety Evaluation Suite for Multimodal Large Language Models",
+    "doi": "https://doi.org/10.52202/079017-0232",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "113_W4412945189",
+    "openalex_id": "https://openalex.org/W4412945189",
+    "title": "HiddenDetect: Detecting Jailbreak Attacks against Multimodal Large Language Models via Monitoring Hidden States",
+    "doi": "https://doi.org/10.18653/v1/2025.acl-long.724",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "115_W4416549260",
+    "openalex_id": "https://openalex.org/W4416549260",
+    "title": "UnsafeBench: Benchmarking Image Safety Classifiers on Real-World and AI-Generated Images",
+    "doi": "https://doi.org/10.1145/3719027.3765088",
+    "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "117_W7125768537",
+    "openalex_id": "https://openalex.org/W7125768537",
+    "title": "AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security",
+    "doi": "https://doi.org/10.48550/arxiv.2601.18491",
+    "venue": "arXiv",
+    "raw_n_passages": 9
+  },
+  {
+    "local_pdf_stem": "120_W4391156895",
+    "openalex_id": "https://openalex.org/W4391156895",
+    "title": "AI in supply chain risk assessment: a systematic literature review and bibliometric analysis",
+    "doi": "https://doi.org/10.1007/s43546-026-01436-7",
+    "venue": "SN Business & Economics",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "122_W4390961118",
+    "openalex_id": "https://openalex.org/W4390961118",
+    "title": "Revisiting Jailbreaking for Large Language Models: A Representation Engineering Perspective",
+    "doi": "https://doi.org/10.48550/arxiv.2401.06824",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "126_W4404088475",
+    "openalex_id": "https://openalex.org/W4404088475",
+    "title": "Jailbreaking and Mitigation of Vulnerabilities in Large Language Models",
+    "doi": "https://doi.org/10.63336/eureka.47",
+    "venue": "Eureka",
+    "raw_n_passages": 4
+  },
+  {
+    "local_pdf_stem": "128_W4404356429",
+    "openalex_id": "https://openalex.org/W4404356429",
+    "title": "Towards evaluations-based safety cases for AI scheming",
+    "doi": "https://doi.org/10.48550/arxiv.2411.03336",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "130_W4404783411",
+    "openalex_id": "https://openalex.org/W4404783411",
+    "title": "VLFeedback: A Large-Scale AI Feedback Dataset for Large Vision-Language Models Alignment",
+    "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.358",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "raw_n_passages": 7
+  },
+  {
+    "local_pdf_stem": "132_W4406272103",
+    "openalex_id": "https://openalex.org/W4406272103",
+    "title": "Jailbreaking Multimodal Large Language Models via Shuffle Inconsistency",
+    "doi": "https://doi.org/10.1109/iccv51701.2025.00198",
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "133_W4414973799",
+    "openalex_id": "https://openalex.org/W4414973799",
+    "title": "VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation",
+    "doi": "https://doi.org/10.48550/arxiv.2510.05156",
+    "venue": "arXiv",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "134_W4415306780",
+    "openalex_id": "https://openalex.org/W4415306780",
+    "title": "Safety Pretraining: Toward the Next Generation of Safe AI",
+    "doi": "https://doi.org/10.52202/085713-1467",
+    "venue": "neural information processing systems",
+    "raw_n_passages": 4
+  },
+  {
+    "local_pdf_stem": "135_W4414133540",
+    "openalex_id": "https://openalex.org/W4414133540",
+    "title": "Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance strategies for real-world deployment",
+    "doi": "https://doi.org/10.12688/f1000research.169927.1",
+    "venue": "F1000Research",
+    "raw_n_passages": 5
+  },
+  {
+    "local_pdf_stem": "136_W4413145871",
+    "openalex_id": "https://openalex.org/W4413145871",
+    "title": "Distraction is All You Need for Multimodal Large Language Model Jailbreaking",
+    "doi": "https://doi.org/10.1109/cvpr52734.2025.00884",
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "137_W4417446096",
+    "openalex_id": "https://openalex.org/W4417446096",
+    "title": "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer",
+    "doi": "https://doi.org/10.1109/iros61738.2026.11777618",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "138_W4412945237",
+    "openalex_id": "https://openalex.org/W4412945237",
+    "title": "Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding",
+    "doi": "https://doi.org/10.18653/v1/2025.acl-long.657",
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "140_W4403345328",
+    "openalex_id": "https://openalex.org/W4403345328",
+    "title": "ETA: Evaluating Then Aligning Safety of Vision Language Models at Inference Time",
+    "doi": "https://doi.org/10.48550/arxiv.2410.06625",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "141_W4403795327",
+    "openalex_id": "https://openalex.org/W4403795327",
+    "title": "HAICOSYSTEM: An Ecosystem for Sandboxing Safety Risks in Human-AI Interactions",
+    "doi": "https://doi.org/10.48550/arxiv.2409.16427",
+    "venue": "arXiv",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "144_W4403885302",
+    "openalex_id": "https://openalex.org/W4403885302",
+    "title": "PyRIT: A Framework for Security Risk Identification and Red Teaming in Generative AI System",
+    "doi": "https://doi.org/10.48550/arxiv.2410.02828",
+    "venue": "arXiv",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "145_W4406975315",
+    "openalex_id": "https://openalex.org/W4406975315",
+    "title": "A sketch of an AI control safety case",
+    "doi": "https://doi.org/10.48550/arxiv.2501.17315",
+    "venue": "arXiv",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "147_W7160106859",
+    "openalex_id": "https://openalex.org/W7160106859",
+    "title": "Ideator: Jailbreaking and Benchmarking Large Vision-Language Models Using Themselves",
+    "doi": "https://doi.org/10.1109/iccv51701.2025.00830",
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "148_W4413146021",
+    "openalex_id": "https://openalex.org/W4413146021",
+    "title": "Immune: Improving Safety Against Jailbreaks in Multi-modal LLMs via Inference-Time Alignment",
+    "doi": "https://doi.org/10.1109/cvpr52734.2025.02331",
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "149_W4405311799",
+    "openalex_id": "https://openalex.org/W4405311799",
+    "title": "AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models",
+    "doi": "https://doi.org/10.48550/arxiv.2412.08608",
+    "venue": "International Conference on Learning Representations",
+    "raw_n_passages": 1
+  },
+  {
+    "local_pdf_stem": "prior_read1_0",
+    "openalex_id": null,
+    "title": "Jailbroken: How Does LLM Safety Training Fail?",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "prior_read1_1",
+    "openalex_id": null,
+    "title": "Published as a conference paper at ICLR 2024",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "prior_read1_8",
+    "openalex_id": null,
+    "title": "Regulation & Governance (2024) 18, 3–32                                                                                               doi:10.1111/rego.12512",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 0
+  },
+  {
+    "local_pdf_stem": "prior_read2_1",
+    "openalex_id": null,
+    "title": "arXiv:2502.14143v1 [cs.MA] 19 Feb 2025",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 2
+  },
+  {
+    "local_pdf_stem": "prior_read2_2",
+    "openalex_id": null,
+    "title": "AI Control: Improving Safety Despite Intentional Subversion",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 3
+  },
+  {
+    "local_pdf_stem": "prior_read2_6",
+    "openalex_id": null,
+    "title": "Published in Transactions on Machine Learning Research (09/2024)",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 15
+  },
+  {
+    "local_pdf_stem": "prior_read2_7",
+    "openalex_id": null,
+    "title": "arxiv.org/abs/123",
+    "doi": null,
+    "venue": null,
+    "source_note": "prior-read full text (fulltexts_extra)",
+    "raw_n_passages": 13
+  }
+]
