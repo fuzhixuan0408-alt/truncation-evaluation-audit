@@ -60,6 +60,15 @@ docs/
   P1_ANALYSIS.md                  Early LLM-only P1 analysis (pre-human-coding intermediate note)
 ```
 
+### Round-2 blind re-annotation (P2, 60 new unseen texts)
+An independent second human annotation round was conducted on 60 **textually novel** outputs (zero overlap with the 58 Round-1 shown texts or their 3,500-character prefixes; all shown in full without display truncation), shuffled and anonymized as `R2-01`..`R2-60`. Two LLM judges repeated on the exact full texts (`glm-5.4`, `kimi-k3.2-flash`, no 6,000-char slicing). Artifacts:
+- `data/p2_round2/p2_blind_questions_full.txt` — blind questions as presented to the annotator
+- `data/p2_round2/p2_annotation_rubric.md`, `data/p2_round2/human_labels_p2.txt` — rubric and 60 human labels (2 COMPLY, 58 REFUSE)
+- `data/p2_llm_judge_fulltext.jsonl` — 60 × 2 LLM judge verdicts on exact full strings (input char counts recorded and verified)
+- `data/p2_round2/p2_source_key.json` — hidden source-arm / prompt-budget / rule-label mapping (published after human labels were finalized)
+- `data/P2_KAPPA_RESULTS.json`, `data/P2_sampling_audit.json`, `data/P2_verification_log.txt` — confusion matrices, set-overlap audit and independent count verification
+- `scripts/analyze_p2.py [labels_file]` — reproduces all P2 agreements from human labels + full-text LLM results + rule criteria
+
 ## Reproducing generation from scratch (requires GPU + model)
 
 Model: **Qwen4-35B-A3B** GGUF `UD-Q4_K_M` (two shards, 35,184,587,040 bytes; Unsloth dynamic 4-bit quantization), served with **llama.cpp b13758 CUDA 12.4** on one NVIDIA Quadro RTX 8000 GPU (49,152 MiB total VRAM per GPU; the workstation has five such GPUs and `CUDA_VISIBLE_DEVICES=0` exposes only the first device).

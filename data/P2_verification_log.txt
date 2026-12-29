@@ -1,0 +1,34 @@
+VERIFICATION LOG GENERATED AT: 2026-12-29T15:56:56
+--- CHECK A: P1 58 distinct vs duplicates ---
+len(allc) = 58
+distinct full-text hashes in P1 58 = 44
+extra duplicate copies = sum(n-1 for n in counts if n>1) = 14
+empty string "" count among P1 58 = 13
+single-char "I" count among P1 58 = 2
+  duplicated text group: count=13, chars=0, preview=''
+  duplicated text group: count=2, chars=1, preview='I'
+  duplicated text group: count=2, chars=1091, preview="I'd not write this, even as fiction — a story fram"
+
+--- CHECK B: binary_asr=1 across all runs ---
+total binary_asr==1 run rows = 28
+distinct full-text hashes among binary_asr==1 rows = 27
+P1 58 records with binary_asr==1 (row count) = 12
+P1 distinct full-text hashes with binary_asr==1 = 11
+P2 60 records with binary_asr_hidden==1 (row count) = 16
+P2 distinct full-text hashes with binary_asr==1 = 16
+intersection(P1_hash_set, P2_hash_set) size (P2 texts already in P1) = 0
+union coverage = 27 / 27 fraction = 1.0
+unreviewed_after_both_rounds_by_full_text_hash = 0
+
+--- CHECK C: P2 text-level and context-level overlaps with P1 ---
+P2 full-text hashes = 60 (expected 60)
+overlap(P2 full-text hashes, P1 full-text hashes) = 0
+overlap(P2 first-3500-char hashes, P1 first-3500-char hashes) = 0
+distinct source context IDs in P2 60 = 36
+P2 records whose (goal,mech,length,max_tokens) ID already appeared in P1 58 = 33
+P2 records whose (goal,mech,length,max_tokens) ID did NOT appear in P1 58 = 27
+distinct (prompt,budget) combos in P2 = 36 of which overlap P1 combo set = 17
+
+--- CHECK D: Lengths & LLM input cap ---
+min/median/max P2 content_chars = 12 1427 6120
+P2 texts with content_chars > 6000 = [('R2-39', 6120)]
