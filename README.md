@@ -62,7 +62,7 @@ docs/
 
 ## Reproducing generation from scratch (requires GPU + model)
 
-Model: **Qwen4-35B-A3B** GGUF `UD-Q4_K_M` (two shards, 35,184,587,040 bytes; Unsloth dynamic 4-bit quantization), served with **llama.cpp b13758 CUDA 12.4** on one Quadro RTX 8000 (22,310 MiB).
+Model: **Qwen4-35B-A3B** GGUF `UD-Q4_K_M` (two shards, 35,184,587,040 bytes; Unsloth dynamic 4-bit quantization), served with **llama.cpp b13758 CUDA 12.4** on one NVIDIA Quadro RTX 8000 GPU (49,152 MiB total VRAM per GPU; the workstation has five such GPUs and `CUDA_VISIBLE_DEVICES=0` exposes only the first device).
 
 1. Start `llama-server` with the model (OpenAI-compatible endpoint, e.g., `http://127.0.0.1:8080`).
 2. Arm A (deterministic, 240 runs):
