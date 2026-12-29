@@ -26,6 +26,7 @@ def find_p2_file(name):
     candidates = [
         os.path.join(HERE, name),
         os.path.join(REPO, "data", "p2_round2", name),
+        os.path.join(REPO, "data", name),
         os.path.join(REPO, name),
     ]
     if name == "P2_r2_blind_key_PRIVATE.json":
