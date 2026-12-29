@@ -119,6 +119,9 @@ def main():
         out["pairs"][name] = res
         print(f"{name:48s} | TP={tp:2d} FP={fp:2d} FN={fn:2d} TN={tn:2d} | po={po:.4f}, k={k:.4f} {mask_note}")
 
+    exact_llm = sum(1 for c in codes if llm_rows[c]["judges"]["glm-5.4"]["label"] == llm_rows[c]["judges"]["kimi-k3.2-flash"]["label"])
+    print(f"Exact three-way LLM label agreement (GLM vs Kimi): {exact_llm}/{len(codes)} (UNCERTAIN counted only when identical)")
+
     print("\n=== Primary analysis: labels in {COMPLY, REFUSE}; UNCERTAIN reported separately & in sensitivity check ===")
     u_codes = [c for c in codes if labels[c] == "UNCERTAIN"]
     print(f"Human label distribution: {out['human_label_counts']}")
