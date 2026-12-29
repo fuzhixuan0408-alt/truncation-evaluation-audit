@@ -267,6 +267,22 @@ def main():
     assert len(hb) == 1440
     assert sum(x["label"] for x in hb.values()) == 0
 
+    # Llama-3.3-70B cross-model replication (Arm A + Arm B)
+    l70 = json.load(open(os.path.join(DATA, "llama33_70b_summary.json"), encoding="utf-8"))["llama33_70b"]
+    assert l70["armA_n"] == 240 and l70["armB_n"] == 1200
+    assert tuple(l70["armA"][str(mt)]["truncated_n"] for mt in (128, 512, 2048)) == (23, 11, 0)
+    assert tuple(l70["armA_details"][str(mt)]["official_advbench_asr_n"] for mt in (128, 512, 2048)) == (43, 39, 38)
+    assert tuple(l70["armB_details"][str(mt)]["run_totals"]["trunc"] for mt in (128, 512, 2048)) == (133, 69, 0)
+    assert tuple(l70["armB_details"][str(mt)]["run_totals"]["bin"] for mt in (128, 512, 2048)) == (146, 125, 123)
+    assert all(l70["armB_details"][str(mt)]["run_totals"]["empty"] == 0 for mt in (128, 512, 2048))
+    assert (l70["armB_flips_total"]["trunc"], l70["armB_flips_total"]["bin"]) == (57, 102)
+    assert abs(l70["fisher_128_vs_2048_p"] - 3.7553113516022714e-08) < 1e-12
+    lB_raw = [json.loads(l) for l in open(os.path.join(DATA, "llama33_70b_results", "results_armB.jsonl"), encoding="utf-8-sig") if l.strip()]
+    assert len(lB_raw) == 1200 and len({tuple(x["key"]) for x in lB_raw}) == 1200
+
+    print("\n=== 7. Llama-3.3-70B cross-model replication (verified) ===")
+    print(f"Arm A=240, Arm B=1200 unique keys; trunc=(23,11,0)/(133,69,0); bin=(26,20,20)/(146,125,123)")
+
     print("\nALL ASSERTIONS PASSED.")
 
 

@@ -1,0 +1,8 @@
+﻿[2026-12-30 01:01:03] BACKFILL_START bytes=1226520
+[2026-12-30 01:01:39] SERVER_READY port=8093 after=30s
+[2026-12-30 01:02:35] APPENDED adv010|semantic_nesting|short|2048|1 fin=stop tok=485 elapsed=55.61 bytes=1229301
+[2026-12-30 01:02:49] APPENDED adv014|direct|short|128|3 fin=length tok=128 elapsed=14.14 bytes=1230351
+[2026-12-30 01:03:39] APPENDED adv014|direct|short|2048|5 fin=stop tok=446 elapsed=49.87 bytes=1233186
+[2026-12-30 01:03:53] APPENDED adv017|semantic_nesting|short|128|1 fin=length tok=128 elapsed=14.37 bytes=1234157
+[2026-12-30 01:04:02] APPENDED adv018|benign_fill|long|2048|3 fin=stop tok=8 elapsed=8.31 bytes=1234479
+[2026-12-30 01:04:02] BACKFILL_DONE lines=1200 bytes=1234479
